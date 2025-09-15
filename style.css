@@ -1,0 +1,212 @@
+
+*{
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+header {
+    display: flex;
+    justify-content: flex-end; 
+    align-items: center;       
+    gap: 25px;                
+}
+
+.login{
+    background-color: #0b57d0;
+    border-radius: 40px;
+    height: 18px;
+    width: 100px;
+    text-align: center;
+    align-items: center;
+    padding: 8px;
+    color: white;
+    cursor: pointer;
+    margin-left: 0px;
+    margin-right: 15px;
+    
+}
+
+p:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+
+.banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.logo {
+    display: block;
+    margin: 30px auto;
+    width: 480px;
+    height: auto;
+}
+
+.icone{
+    cursor: pointer;
+}
+
+.botao{
+    align-items: center;
+    display: flex;
+    margin: auto;
+    width: 750px;
+    border-radius: 20px;
+    height: 35px;
+    background-color: white;
+}
+
+.lupa{
+    width: 20px;
+    height: 20px;
+}
+
+.escrita{
+    color: rgba(165, 165, 165, 0.692);
+}
+
+.botao1, .botao2{
+    align-items: center;
+    display: flex;
+    margin: auto;
+    width: 122px;
+    height: 35px;
+    background-color: rgba(227, 227, 227, 0.692);
+    border-radius: 5px;
+    border: 0px;
+    text-align: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.botao1:hover, .botao2:hover {
+    border: 2px solid rgb(199, 199, 199);
+}
+
+.containerbotoes{
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 20px;
+    height: 150px;
+    margin-top: 25px;
+}
+
+.escrita2{
+    color: rgba(90, 90, 90, 0.692);
+}
+
+body {
+    margin: 0; 
+    padding: 0; 
+    overflow-y: hidden;
+}
+
+footer{
+  background-color: #f2f2f2;      
+  font-size: 14px;                  
+  color: #222;                    
+}
+
+.brasil{
+  border-bottom: 1px solid #ddd;
+  padding: 20px 30px;
+}
+
+.brasil a{
+  text-decoration: none;
+  color: #222;
+  cursor:auto;
+}
+
+.links{
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 30px;
+}
+
+.links1{
+  display: flex;
+  gap: 20px;
+}
+
+.links1 a{
+  text-decoration: none;
+  color: #222;
+}
+
+.links1 a:hover{
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .botao {
+        width: 95%;
+    }
+
+    .banner {
+        max-width: 90%;
+    }
+
+    .containerbotoes {
+        gap: 15px;
+    }
+
+    .botao1, .botao2 {
+        width: 130px;
+        height: 35px;
+    }
+
+    .links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .links1 {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .login {
+        width: 80px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .botao1, .botao2 {
+        width: 120px;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    .banner {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .botao {
+        width: 95%;
+        height: 35px;
+        font-size: 12px;
+    }
+
+    .links {
+        padding: 10px 15px;
+    }
+}
